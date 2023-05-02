@@ -115,3 +115,6 @@ int main()
 	fun('a', 1);
 	return 0;
 }
+
+
+fun()
