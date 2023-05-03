@@ -101,20 +101,69 @@ using namespace std;
 //}
 
 // 3.参数类型顺序不同
-void fun(int a, char b)
-{
-	cout << "fun(int a,char b)" << endl;
-}
-void fun(char b, int a)
-{
-	cout << "fun(char b,int a" << endl;
-}
-int main()
-{
-	fun(1, 'a');
-	fun('a', 1);
-	return 0;
-}
+//void fun(int a, char b)
+//{
+//	cout << "fun(int a,char b)" << endl;
+//}
+//void fun(char b, int a)
+//{
+//	cout << "fun(char b,int a" << endl;
+//}
+//int main()
+//{
+//	fun(1, 'a');
+//	fun('a', 1);
+//	return 0;
+//}
 
 
-fun()
+//// 交换函数中的函数重载
+//void swap(int* a, int* b)
+//{
+//	int tmp = *a;
+//	*a = *b;
+//	*b = tmp;
+//}
+//void swap(double* a, double* b)
+//{
+//	double tmp = *a;
+//	*a = *b;
+//	*b = tmp;
+//}
+//int main()
+//{
+//	int a = 1, b = 2;
+//	double c = 1.1, d = 2.2;
+//	swap(&a, &b);
+//	swap(&c, &d);
+//	return 0;
+//}
+
+//int main()
+//{
+//	int a = 10;
+//	double b = 2.2;
+//	char c = 'c';
+//	cout << a << endl;
+//	cout << b << endl;
+//	cout << c << endl;
+//}
+
+//// C++ 调用 C语言 的库
+//extern "C"
+//{
+//     #include<Stack.h>
+//}
+
+
+// C语言 调用 C++ 的库
+#ifdef _cplusplus
+
+extern "C"
+{
+#endif // _cplusplus
+	void StackInit(ST* ps);
+	// ....
+#ifdef // _cplusplus
+}
+#endif // _cplusplus
