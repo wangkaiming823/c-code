@@ -157,13 +157,13 @@ using namespace std;
 
 
 // CÓïÑÔ µ÷ÓÃ C++ µÄ¿â
-#ifdef _cplusplus
-
-extern "C"
-{
-#endif // _cplusplus
-	void StackInit(ST* ps);
-	// ....
-#ifdef // _cplusplus
-}
-#endif // _cplusplus
+//#ifdef _cplusplus
+//
+//extern "C"
+//{
+//#endif // _cplusplus
+//	void StackInit(ST* ps);
+//	 ....
+//#ifdef // _cplusplus
+//}
+//#endif // _cplusplus
