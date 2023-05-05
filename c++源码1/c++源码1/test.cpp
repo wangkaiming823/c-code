@@ -167,3 +167,94 @@ using namespace std;
 //#ifdef // _cplusplus
 //}
 //#endif // _cplusplus
+
+//int main()
+//{
+//	int a = 10;
+//	int& b;//引用在定义时必须初始化
+//}
+
+
+//int main()
+//{
+//	int a = 10;
+//	int& b = a;
+//	int& c = b;
+//	c++;//一个变量可以有多个引用
+//	return 0;
+//}
+
+//int main()
+//{
+//	int x = 10;
+//	int b = x;
+//	int& c = b;
+//	++c;
+//	return 0;
+//}
+
+//void Swap(int* a, int* b)
+//{
+//	int tmp = *a;
+//	*a = *b;
+//	*b = tmp;
+//}
+//void Swap(int& a, int& b)
+//{
+//	int tmp = a;
+//	a = b;
+//	b = tmp;
+//}
+//int main()
+//{
+//	int a = 10;
+//	int b = 20;
+//	Swap(a, b);
+//	return 0;
+//}
+
+//int Count()
+//{
+//	int n = 0;
+//	n++;
+//	//......
+//	return n;
+//}
+//int main()
+//{
+//	int ret = Count();
+//	return 0;
+//}
+
+//int& Count()
+//{
+//	static int n = 0;
+//	n++;
+//	//......
+//	return n;
+//}
+//int main()
+//{
+//	int& ret = Count();
+//	cout << ret << endl;
+//	cout << ret << endl;
+//	return 0;
+//}
+
+
+// 顺序表中在指定位置插入一个数据
+void SeqListInsert(SeqList* ps, int pos, SLDataType x)
+{
+	assert(pos <= ps->size && pos >= 0);
+	SeqLisrCheckCapacity(ps);
+	int end = ps->size - 1;
+	while (end >= pos)
+	{
+		ps->a[end + 1] = ps->a[end];
+		end--;
+	}
+	ps->a[pos] = x;
+	ps->size++;
+}
+
+int& 
