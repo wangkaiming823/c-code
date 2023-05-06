@@ -242,19 +242,157 @@ using namespace std;
 //}
 
 
-// 顺序表中在指定位置插入一个数据
-void SeqListInsert(SeqList* ps, int pos, SLDataType x)
-{
-	assert(pos <= ps->size && pos >= 0);
-	SeqLisrCheckCapacity(ps);
-	int end = ps->size - 1;
-	while (end >= pos)
-	{
-		ps->a[end + 1] = ps->a[end];
-		end--;
-	}
-	ps->a[pos] = x;
-	ps->size++;
-}
+//// 顺序表中在指定位置插入一个数据
+//void SeqListInsert(SeqList* ps, int pos, SLDataType x)
+//{
+//	assert(pos <= ps->size && pos >= 0);
+//	SeqLisrCheckCapacity(ps);
+//	int end = ps->size - 1;
+//	while (end >= pos)
+//	{
+//		ps->a[end + 1] = ps->a[end];
+//		end--;
+//	}
+//	ps->a[pos] = x;
+//	ps->size++;
+//}
 
-int& 
+//int& SLAt(SL& s, int pos)
+//{
+//	assert(pos >= 0 && pos <= s.size);
+//	return s.a[pos];
+//}
+
+
+//权限
+//int main()
+//{
+//	//权限不能放大
+//	const int a = 10;
+//	const int& b = a;
+//	return 0;
+//}
+
+//int main()
+//{
+//	//权限可以缩小
+//	int a = 10;
+//	const int& b = a;
+//	return 0;
+//}
+
+//int main()
+//{
+//	int ii = 1;
+//	double dd = ii;
+//	double& rdd = ii;
+//	return 0;
+//}
+
+//void func1(int n)
+//{}
+//void func2(const int& n)
+//{}
+//int main()
+//{
+//	int a = 10;
+//	const int b = 20;
+//	func1(a);
+//	func1(b);
+//	func1(30);
+//
+//	func2(a);
+//	func2(b);
+//	func2(30);
+//	return 0;
+//}
+//
+//typedef int SLTDataType;
+//typedef struct SListNode
+//{
+//	SLTDataType data;
+//	struct SListNode* next;
+//}SLTNode;
+
+//从开辟空间的角度上
+//int main()
+//{
+//	//语法的角度，ra没有空间
+//	int a = 10;
+//	int& ra = a;
+//	ra = 20;
+//
+//	//语法的角度，pa开了4 or 8 byte空间
+//	int* pa = &a;
+//	*pa = 20;
+//	return 0;
+//}
+
+//#define ADD(a,b) ((a)+(b))
+//int main()
+//{
+//	int ret = 0;
+//	cout << ADD(1, 2) << endl;
+//	return 0;
+//}
+
+//inline void ADD(int x, int y)
+//{
+//	int c = x + y;
+//	printf("x+y= %d\n", c);
+//}
+//int main()
+//{
+//	int c = 1 + 2;
+//	printf("x+y= %d\n", c);
+//	return 0;
+//}
+
+//// auto遍历数组
+//int main()
+//{
+//	// 旧版的遍历a数组 low
+//	int a[] = { 1,2,3,4,5,6,7,8,9,10 };
+//	for (int i = 0; i < sizeof(a) / sizeof(int); i++)
+//	{
+//		cout << a[i] << " ";
+//	}
+//	cout << endl;
+//
+//	// 运用范围for（auto关键字）自动依次取a的数据，赋值给e
+//	for (auto e : a)
+//	{
+//		cout << e << " ";
+//	}
+//	cout << endl;
+//	return 0;
+//}
+
+//int main()
+//{
+//	int a = 10;
+//	auto b = &a; //int* 
+//	auto* c = &a;//int*强调一定要传指针
+//	auto& d = a;//int强调c是一个引用
+//	cout << typeid(b).name() << endl;
+//	cout << typeid(c).name() << endl;
+//	cout << typeid(d).name() << endl;
+//	return 0;
+//}
+
+void f(int)
+{
+	cout << "f(int)" << endl;
+}
+void f(int*)
+{
+	cout << "f(int*)" << endl;
+}
+int main()
+{
+	f(0);
+	f(NULL);
+	f((int*)NULL);
+	f(nullptr);
+	return 0;
+}
