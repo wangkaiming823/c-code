@@ -380,19 +380,24 @@ using namespace std;
 //	return 0;
 //}
 
-void f(int)
-{
-	cout << "f(int)" << endl;
-}
-void f(int*)
-{
-	cout << "f(int*)" << endl;
-}
+//void f(int)
+//{
+//	cout << "f(int)" << endl;
+//}
+//void f(int*)
+//{
+//	cout << "f(int*)" << endl;
+//}
+//int main()
+//{
+//	f(0);
+//	f(NULL);
+//	f((int*)NULL);
+//	f(nullptr);
+//	return 0;
+//}
+
 int main()
 {
-	f(0);
-	f(NULL);
-	f((int*)NULL);
-	f(nullptr);
 	return 0;
 }
