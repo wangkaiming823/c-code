@@ -1,2 +1,12 @@
 ﻿  test.cpp
-  c++源码1.vcxproj -> F:\c++代码仓库\c-code\c++源码1\Debug\c++源码1.exe
+F:\c++代码仓库\c-code\c++源码1\c++源码1\test.cpp(416,16): error C2660: “Stack::StackInit”: 函数不接受 0 个参数
+F:\c++代码仓库\c-code\c++源码1\c++源码1\test.cpp(406,7): message : 参见“Stack::StackInit”的声明
+F:\c++代码仓库\c-code\c++源码1\c++源码1\test.cpp(417,17): error C2664: “void Stack::StackPush(Stack *)”: 无法将参数 1 从“int”转换为“Stack *”
+F:\c++代码仓库\c-code\c++源码1\c++源码1\test.cpp(417,16): message : 从整型强制转换为指针类型要求 reinterpret_cast、C 样式强制转换或函数样式强制转换
+F:\c++代码仓库\c-code\c++源码1\c++源码1\test.cpp(407,7): message : 参见“Stack::StackPush”的声明
+F:\c++代码仓库\c-code\c++源码1\c++源码1\test.cpp(418,17): error C2664: “void Stack::StackPush(Stack *)”: 无法将参数 1 从“int”转换为“Stack *”
+F:\c++代码仓库\c-code\c++源码1\c++源码1\test.cpp(418,16): message : 从整型强制转换为指针类型要求 reinterpret_cast、C 样式强制转换或函数样式强制转换
+F:\c++代码仓库\c-code\c++源码1\c++源码1\test.cpp(407,7): message : 参见“Stack::StackPush”的声明
+F:\c++代码仓库\c-code\c++源码1\c++源码1\test.cpp(419,20): error C2664: “void Stack::StackPush(Stack *)”: 无法将参数 1 从“int”转换为“Stack *”
+F:\c++代码仓库\c-code\c++源码1\c++源码1\test.cpp(419,19): message : 从整型强制转换为指针类型要求 reinterpret_cast、C 样式强制转换或函数样式强制转换
+F:\c++代码仓库\c-code\c++源码1\c++源码1\test.cpp(407,7): message : 参见“Stack::StackPush”的声明

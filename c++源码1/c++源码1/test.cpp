@@ -397,7 +397,58 @@ using namespace std;
 //	return 0;
 //}
 
+//struct Stack
+//{
+//	int* a;
+//	int top;
+//	int capacity;
+//
+//	void StackInit(struct Stack* ps);
+//	void StackPush(struct Stack* ps);
+//	void StackPop(struct Stack* ps);
+//};
+//
+//int main()
+//{
+//	Stack st1;
+//	Stack st2;
+//	
+//	st1.StackInit();
+//	st1.StackPush(1);
+//	st1.StackPush(2);
+//    st1.StackPush(3);
+//	return 0;
+//}
+
+
+// C语言
+//typedef struct ListNode_C
+//{
+//	struct ListNode_C* next;
+//	int val;
+//};
+//
+//// C++
+//struct ListNode_CPP
+//{
+//	ListNode_CPP* next;
+//	int val;
+//};
+
+
+// 类的实例化
+class Person
+{
+public:
+	void personfunc();
+private:
+	char* _name;
+	int _age;
+	int _weight;
+};
 int main()
 {
-	return 0;
+	Person p1;//类的实例化
+	Person p2;
+	Person p3;
 }
