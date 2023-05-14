@@ -1,15 +1,15 @@
-#include <iostream>
+ï»¿#include <iostream>
 using namespace std;
 
-//ÃüÃû¿Õ¼ä
+//å‘½åç©ºé—´
 //namespace ming
 //{
 //	int rand = 0;
-//	void fun()//¶¨Òåº¯Êı
+//	void fun()//å®šä¹‰å‡½æ•°
 //	{
 //		printf("ming is handsome\n");
 //	}
-//	struct TreeNode//¶¨Òå½á¹¹Ìå 
+//	struct TreeNode//å®šä¹‰ç»“æ„ä½“ 
 //	{
 //		struct TreeNode* left;
 //		struct TreeNode* right;
@@ -26,13 +26,13 @@ using namespace std;
 //	return 0;
 //}
 
-//// ¸´Ï°CÓïÑÔ
+//// å¤ä¹ Cè¯­è¨€
 //int a = 10;
 //int main()
 //{
-//	int a = 20;// ¾Ö²¿ÓÅÏÈ
-//	printf("%d\n", ::a);//Óò×÷ÓÃÏŞ¶¨·ûºÅ
-//	return 0;// ¿Õ°×±íÊ¾È«¾ÖÓò
+//	int a = 20;// å±€éƒ¨ä¼˜å…ˆ
+//	printf("%d\n", ::a);//åŸŸä½œç”¨é™å®šç¬¦å·
+//	return 0;// ç©ºç™½è¡¨ç¤ºå…¨å±€åŸŸ
 //}
 
 //int main()
@@ -61,7 +61,7 @@ using namespace std;
 //	return 0;
 //}
 
-// È±Ê¡²ÎÊıÔÚÊµ¼ÊÖĞµÄÓ¦ÓÃ
+// ç¼ºçœå‚æ•°åœ¨å®é™…ä¸­çš„åº”ç”¨
 //struct Stack
 //{
 //	int* _a;
@@ -76,11 +76,11 @@ using namespace std;
 //int main()
 //{
 //	struct Stack st;
-//	StackInit(&st);//²»ÖªµÀcapacity¶à´óÊ±£¬ÓÃÈ±Ê¡²ÎÊı
+//	StackInit(&st);//ä¸çŸ¥é“capacityå¤šå¤§æ—¶ï¼Œç”¨ç¼ºçœå‚æ•°
 //}
 
 
-// 1.²ÎÊıÀàĞÍ²»Í¬
+// 1.å‚æ•°ç±»å‹ä¸åŒ
 //int fun(int a, int b)
 //{
 //	return a+b;
@@ -90,7 +90,7 @@ using namespace std;
 //	return a + b;
 //}
 
-//// 2.²ÎÊı¸öÊı²»Í¬
+//// 2.å‚æ•°ä¸ªæ•°ä¸åŒ
 //void fun()
 //{
 //	cout << "fun()" << endl;
@@ -100,7 +100,7 @@ using namespace std;
 //	cout << "fun(a)" << endl;
 //}
 
-// 3.²ÎÊıÀàĞÍË³Ğò²»Í¬
+// 3.å‚æ•°ç±»å‹é¡ºåºä¸åŒ
 //void fun(int a, char b)
 //{
 //	cout << "fun(int a,char b)" << endl;
@@ -117,7 +117,7 @@ using namespace std;
 //}
 
 
-//// ½»»»º¯ÊıÖĞµÄº¯ÊıÖØÔØ
+//// äº¤æ¢å‡½æ•°ä¸­çš„å‡½æ•°é‡è½½
 //void swap(int* a, int* b)
 //{
 //	int tmp = *a;
@@ -149,14 +149,14 @@ using namespace std;
 //	cout << c << endl;
 //}
 
-//// C++ µ÷ÓÃ CÓïÑÔ µÄ¿â
+//// C++ è°ƒç”¨ Cè¯­è¨€ çš„åº“
 //extern "C"
 //{
 //     #include<Stack.h>
 //}
 
 
-// CÓïÑÔ µ÷ÓÃ C++ µÄ¿â
+// Cè¯­è¨€ è°ƒç”¨ C++ çš„åº“
 //#ifdef _cplusplus
 //
 //extern "C"
@@ -171,7 +171,7 @@ using namespace std;
 //int main()
 //{
 //	int a = 10;
-//	int& b;//ÒıÓÃÔÚ¶¨ÒåÊ±±ØĞë³õÊ¼»¯
+//	int& b;//å¼•ç”¨åœ¨å®šä¹‰æ—¶å¿…é¡»åˆå§‹åŒ–
 //}
 
 
@@ -180,7 +180,7 @@ using namespace std;
 //	int a = 10;
 //	int& b = a;
 //	int& c = b;
-//	c++;//Ò»¸ö±äÁ¿¿ÉÒÔÓĞ¶à¸öÒıÓÃ
+//	c++;//ä¸€ä¸ªå˜é‡å¯ä»¥æœ‰å¤šä¸ªå¼•ç”¨
 //	return 0;
 //}
 
@@ -242,7 +242,7 @@ using namespace std;
 //}
 
 
-//// Ë³Ğò±íÖĞÔÚÖ¸¶¨Î»ÖÃ²åÈëÒ»¸öÊı¾İ
+//// é¡ºåºè¡¨ä¸­åœ¨æŒ‡å®šä½ç½®æ’å…¥ä¸€ä¸ªæ•°æ®
 //void SeqListInsert(SeqList* ps, int pos, SLDataType x)
 //{
 //	assert(pos <= ps->size && pos >= 0);
@@ -264,10 +264,10 @@ using namespace std;
 //}
 
 
-//È¨ÏŞ
+//æƒé™
 //int main()
 //{
-//	//È¨ÏŞ²»ÄÜ·Å´ó
+//	//æƒé™ä¸èƒ½æ”¾å¤§
 //	const int a = 10;
 //	const int& b = a;
 //	return 0;
@@ -275,7 +275,7 @@ using namespace std;
 
 //int main()
 //{
-//	//È¨ÏŞ¿ÉÒÔËõĞ¡
+//	//æƒé™å¯ä»¥ç¼©å°
 //	int a = 10;
 //	const int& b = a;
 //	return 0;
@@ -314,15 +314,15 @@ using namespace std;
 //	struct SListNode* next;
 //}SLTNode;
 
-//´Ó¿ª±Ù¿Õ¼äµÄ½Ç¶ÈÉÏ
+//ä»å¼€è¾Ÿç©ºé—´çš„è§’åº¦ä¸Š
 //int main()
 //{
-//	//Óï·¨µÄ½Ç¶È£¬raÃ»ÓĞ¿Õ¼ä
+//	//è¯­æ³•çš„è§’åº¦ï¼Œraæ²¡æœ‰ç©ºé—´
 //	int a = 10;
 //	int& ra = a;
 //	ra = 20;
 //
-//	//Óï·¨µÄ½Ç¶È£¬pa¿ªÁË4 or 8 byte¿Õ¼ä
+//	//è¯­æ³•çš„è§’åº¦ï¼Œpaå¼€äº†4 or 8 byteç©ºé—´
 //	int* pa = &a;
 //	*pa = 20;
 //	return 0;
@@ -348,10 +348,10 @@ using namespace std;
 //	return 0;
 //}
 
-//// auto±éÀúÊı×é
+//// autoéå†æ•°ç»„
 //int main()
 //{
-//	// ¾É°æµÄ±éÀúaÊı×é low
+//	// æ—§ç‰ˆçš„éå†aæ•°ç»„ low
 //	int a[] = { 1,2,3,4,5,6,7,8,9,10 };
 //	for (int i = 0; i < sizeof(a) / sizeof(int); i++)
 //	{
@@ -359,7 +359,7 @@ using namespace std;
 //	}
 //	cout << endl;
 //
-//	// ÔËÓÃ·¶Î§for£¨auto¹Ø¼ü×Ö£©×Ô¶¯ÒÀ´ÎÈ¡aµÄÊı¾İ£¬¸³Öµ¸øe
+//	// è¿ç”¨èŒƒå›´forï¼ˆautoå…³é”®å­—ï¼‰è‡ªåŠ¨ä¾æ¬¡å–açš„æ•°æ®ï¼Œèµ‹å€¼ç»™e
 //	for (auto e : a)
 //	{
 //		cout << e << " ";
@@ -372,8 +372,8 @@ using namespace std;
 //{
 //	int a = 10;
 //	auto b = &a; //int* 
-//	auto* c = &a;//int*Ç¿µ÷Ò»¶¨Òª´«Ö¸Õë
-//	auto& d = a;//intÇ¿µ÷cÊÇÒ»¸öÒıÓÃ
+//	auto* c = &a;//int*å¼ºè°ƒä¸€å®šè¦ä¼ æŒ‡é’ˆ
+//	auto& d = a;//intå¼ºè°ƒcæ˜¯ä¸€ä¸ªå¼•ç”¨
 //	cout << typeid(b).name() << endl;
 //	cout << typeid(c).name() << endl;
 //	cout << typeid(d).name() << endl;
@@ -421,7 +421,7 @@ using namespace std;
 //}
 
 
-// CÓïÑÔ
+// Cè¯­è¨€
 //typedef struct ListNode_C
 //{
 //	struct ListNode_C* next;
@@ -436,19 +436,83 @@ using namespace std;
 //};
 
 
-// ÀàµÄÊµÀı»¯
-class Person
+// ç±»çš„å®ä¾‹åŒ–
+//class Person
+//{
+//public:
+//	void personfunc();
+//private:
+//	char* _name;
+//	int _age;
+//	int _weight;
+//};
+//int main()
+//{
+//	Person p1;//ç±»çš„å®ä¾‹åŒ–
+//	Person p2;
+//	Person p3;
+//}
+
+
+//class Date
+//{
+//public:
+//	void Init(int year, int month, int day)
+//	{
+//		_year = year;
+//		_month = month;
+//		_day = day;
+//	}
+//	void Print()
+//	{
+//		cout << _year << "-" << _month << "-" << _day << endl;
+//	}
+//private:
+//	int _year; Â  Â  // å¹´
+//	int _month; Â  Â // æœˆ
+//	int _day; Â  Â  Â // æ—¥
+//};
+//int main()
+//{
+//	Date d1, d2;
+//	d1.Init(2022, 1, 11);
+//	d2.Init(2022, 1, 12);
+//	d1.Print();
+//	d2.Print();
+//	return 0;
+//}
+
+//class A
+//{
+//	public:
+//		void Print()
+//		{
+//			cout << this << endl;
+//			cout << "Print()" << endl;
+//		}
+//private:
+//	int _a;
+//};
+//int main()
+//{
+//	A* p = nullptr;
+//	p->Print();
+//	return 0;
+//}
+
+class A
 {
 public:
-	void personfunc();
+	void PrintA()
+	{
+		cout << _a << endl;
+	}
 private:
-	char* _name;
-	int _age;
-	int _weight;
+	int _a;
 };
 int main()
 {
-	Person p1;//ÀàµÄÊµÀı»¯
-	Person p2;
-	Person p3;
+	A* p = nullptr;
+	p->PrintA();
+	return 0;
 }
