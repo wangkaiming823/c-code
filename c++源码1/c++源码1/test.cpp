@@ -512,7 +512,7 @@ private:
 };
 int main()
 {
-	A* p = nullptr;
+	A* p = nullptr;dad
 	p->PrintA();
 	return 0;
 }
