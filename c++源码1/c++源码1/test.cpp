@@ -500,19 +500,48 @@ using namespace std;
 //	return 0;
 //}
 
-class A
+//class A
+//{
+//public:
+//	void PrintA()
+//	{
+//		cout << _a << endl;
+//	}
+//private:
+//	int _a;
+//};
+//int main()
+//{
+//	A* p = nullptr;dad
+//	p->PrintA();
+//	return 0;
+//}
+
+
+//class Data
+//{};
+//int main()
+//{
+//	Data d1;//调用存在歧义/二义性
+//	Data d2(2022, 7, 23);
+//}
+
+
+class Date
 {
 public:
-	void PrintA()
+	void print()
 	{
-		cout << _a << endl;
+		cout << _year << "-" << _month << "-" << _day << endl;
 	}
 private:
-	int _a;
+	int _year = 1;
+	int _month = 1;
+	int _day = 1;
 };
 int main()
 {
-	A* p = nullptr;dad
-	p->PrintA();
+	Date d1(2022, 12, 22);
+	Date d2(2023, 11, 22);
 	return 0;
 }
