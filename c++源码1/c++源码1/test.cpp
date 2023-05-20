@@ -526,22 +526,29 @@ using namespace std;
 //	Data d2(2022, 7, 23);
 //}
 
+//
+//class Date
+//{
+//public:
+//	void print()
+//	{
+//		cout << _year << "-" << _month << "-" << _day << endl;
+//	}
+//private:
+//	int _year = 1;
+//	int _month = 1;
+//	int _day = 1;
+//};
+//int main()
+//{
+//	Date d1(2022, 12, 22);
+//	Date d2(2023, 11, 22);
+//	return 0;
+//}2
 
-class Date
-{
-public:
-	void print()
-	{
-		cout << _year << "-" << _month << "-" << _day << endl;
-	}
-private:
-	int _year = 1;
-	int _month = 1;
-	int _day = 1;
-};
+
 int main()
 {
-	Date d1(2022, 12, 22);
-	Date d2(2023, 11, 22);
+	cout << " hello world " << endl;
 	return 0;
-}2
+}
