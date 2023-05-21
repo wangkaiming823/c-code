@@ -551,4 +551,6 @@ int main()
 {
 	cout << " hello world " << endl;
 	return 0;
+	int a = 10;
+	cout << a << endl;
 }
