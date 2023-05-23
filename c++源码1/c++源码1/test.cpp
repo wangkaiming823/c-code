@@ -547,10 +547,54 @@ using namespace std;
 //}2
 
 
-int main()
+//int main()
+//{
+//	cout << " hello world " << endl;
+//	return 0;
+//	int a = 10;
+//	cout << a << endl;1
+//}
+
+//class Date
+//{
+//public:
+//	Date(int year = 1, int month = 1, int day = 1)
+//	{
+//		_year = year;
+//		_month = month;
+//		_day = day;
+//	}
+//
+//	// 不需要写，默认生成就够用，但是默认生成的也没做什么事
+//	//~Date()
+//	//{
+//	//	// ~Date()没有什么需要清理
+//	//	cout << "~Date()" << endl;
+//	//}
+//private:
+//	int _year = 1;
+//	int _month = 1;
+//	int _day = 1;
+//};
+
+
+class Stack()
 {
-	cout << " hello world " << endl;
-	return 0;
-	int a = 10;
-	cout << a << endl;1
+public:
+	void push();
+	void pop();
+	// ......
+
+	// 手动显示写，手动释放资源
+	~Stack()
+	{
+		cout << "~Stack()" << endl;
+		free(_array);
+		_capacity = _size = 0;
+		_array = nullptr;
+	}
+private:
+	int* _array;
+	int _capacity;
+	int _top;
 }
