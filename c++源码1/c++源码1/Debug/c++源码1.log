@@ -1,3 +1,6 @@
 ﻿  test.cpp
-MSVCRTD.lib(exe_main.obj) : error LNK2019: 无法解析的外部符号 _main，函数 "int __cdecl invoke_main(void)" (?invoke_main@@YAHXZ) 中引用了该符号
-F:\c++代码仓库\c-code\c++源码1\Debug\c++源码1.exe : fatal error LNK1120: 1 个无法解析的外部命令
+F:\c++代码仓库\c-code\c++源码1\c++源码1\test.cpp(613,2): error C2652: “Date”: 非法的复制构造函数: 第一个参数不应是“Date”
+F:\c++代码仓库\c-code\c++源码1\c++源码1\test.cpp(604): message : 参见“Date”的声明
+F:\c++代码仓库\c-code\c++源码1\c++源码1\test.cpp(613,6): error C2333: “Date::Date”: 函数声明中有错误；跳过函数体
+F:\c++代码仓库\c-code\c++源码1\c++源码1\test.cpp(624,1): error C2628: “Date”后面接“int”是非法的(是否忘记了“;”?)
+F:\c++代码仓库\c-code\c++源码1\c++源码1\test.cpp(625,1): error C3874: “main”的返回类型应为“int”而非“Date”
