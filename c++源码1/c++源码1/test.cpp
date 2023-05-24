@@ -578,23 +578,57 @@ using namespace std;
 //};
 
 
-class Stack()
+//class Stack()
+//{
+//public:
+//	void push();
+//	void pop();
+//	// ......
+//
+//	// 手动显示写，手动释放资源
+//	~Stack()
+//	{
+//		cout << "~Stack()" << endl;
+//		free(_array);
+//		_capacity = _size = 0;
+//		_array = nullptr;
+//	}
+//private:
+//	int* _array;
+//	int _capacity;
+//	int _top;
+//}
+
+
+// 拷贝构造函数
+class Date
 {
 public:
-	void push();
-	void pop();
-	// ......
-
-	// 手动显示写，手动释放资源
-	~Stack()
+	Date(int year = 1, int month = 1, int day = 1)
 	{
-		cout << "~Stack()" << endl;
-		free(_array);
-		_capacity = _size = 0;
-		_array = nullptr;
+		_year = year;
+		_month = month;
+		_day = day;
+	}
+	Date(Date d)
+	{
+		_year = d._year;
+		_month = d._month;
+		_day = d._day;
 	}
 private:
-	int* _array;
-	int _capacity;
-	int _top;
+	int _year;
+	int _month;
+	int _day;
+}
+void get1(Date d)
+{}
+void get2(Date& d)
+{}
+int main()
+{
+	Date d1(2022, 5, 20);
+	get1(d1);
+	get2(d1);
+	return 0;
 }
