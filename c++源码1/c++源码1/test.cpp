@@ -630,5 +630,5 @@ int main()
 	Date d1(2022, 5, 20);
 	get1(d1);
 	get2(d1);
-	return 0;
+	return 0;2
 }
